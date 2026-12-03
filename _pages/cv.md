@@ -37,4 +37,4 @@ Referee for *Physical Review Letters*, *Physical Review E*, and *Patterns*.
 ## Research and teaching
 
 - [Publications]({{ "/publications/" | relative_url }}): one book (Oxford University Press), journal articles including two in *Physical Review Letters*, and preprints.
-- [Teaching]({{ "/teaching/" | relative_url }}): teaching assistant in physics since 2021, in four courses from introductory physics to nonlinear dynamics.
+- [Teaching]({{ "/teaching/" | relative_url }}): Instructor, Spring 2027. Teaching assistant in physics since 2021, in four courses from introductory physics to nonlinear dynamics. 
