@@ -4,11 +4,12 @@ permalink: /teaching/
 author_profile: true
 ---
 
-I have taught physics at George Washington University as a teaching assistant since 2021, and in 2022 I received the Bennhold Family Award for best graduate-student teaching. I began with introductory calculus-based courses in mechanics and electromagnetism. Since 2023, I have taught PHYS 3127 every fall. It is a final-year undergraduate course on nonlinear dynamics that broadly follows Strogatz's *Nonlinear Dynamics and Chaos*.
+I have taught physics at George Washington University as a teaching assistant since 2021, and in 2022 I received the Bennhold Family Award for best graduate-student teaching. I began with introductory calculus-based courses in mechanics and electromagnetism. Since 2023, I have taught PHYS 3127 every fall. It is a final-year undergraduate course on nonlinear dynamics that broadly follows Strogatz's *Nonlinear Dynamics and Chaos*. In the coming semester (Spring 2027), I will be the Instructor of Record for course PHYS 1011 on classical mechanics. 
 {: .page-intro}
 
 ## Courses
 
+- PHYS 1011, General Physics I (mechanics), Spring 2027 -- Instructor of Record
 - PHYS 3127, Biophysics: Macroscopic Physics in the Life Sciences (nonlinear dynamics), Fall 2023–2026
 - PHYS 1022, University Physics II (electromagnetism), Spring 2026
 - PHYS 1025, University Physics I for life sciences (mechanics), Spring 2022
